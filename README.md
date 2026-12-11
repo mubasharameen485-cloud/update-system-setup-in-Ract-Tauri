@@ -91,7 +91,7 @@ export default function UpdateButton() {
 }
 Use code with caution.
 
-⚠️ Lecture 1 Ke Common Errors & Unke Hal (Yaad Rakhne Ke Liye)
+Lecture 1 Ke Common Errors & Unke Hal (Yaad Rakhne Ke Liye)
 
 
 Error Message	Asli Wajah	Hal (Solution)
