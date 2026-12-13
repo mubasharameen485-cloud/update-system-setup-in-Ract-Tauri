@@ -1,5 +1,5 @@
 
-📚 Lecture 1: Tauri v2 Auto-Updater Plugins & Permissions Setup
+ Lecture 1: Tauri v2 Auto-Updater Plugins & Permissions Setup
 
 Is pehle lecture mein hum dekhenge ke React + Tauri v2 project mein auto-updater lagane ke liye kaun se plugins install karne hote hain, unhein security permissions kaise di jati hain, aur React frontend par "Check for Updates" button ka code kaise likha jata hai.
 
